@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import type { Dictionary } from "@/i18n/types";
 import type { Locale } from "@/i18n/config";
 import LanguageSwitcher from "./LanguageSwitcher";
@@ -29,25 +30,17 @@ export default function Navbar({
           scrolled ? "py-2.5" : "py-3.5"
         }`}
       >
-        <a href={`/${locale}#top`} className="flex items-center gap-2.5">
-          <span className="relative flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-sky to-azure">
-            <span className="absolute inset-0 rounded-xl bg-sky/40 blur-md" />
-            <svg
-              viewBox="0 0 24 24"
-              className="relative h-5 w-5 text-white"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="M12 2 L20 7 V17 L12 22 L4 17 V7 Z" />
-              <path d="M12 22 V12 M12 12 L20 7 M12 12 L4 7" />
-            </svg>
-          </span>
-          <span className="text-lg font-semibold tracking-tight">
-            Cargo<span className="text-sky-soft">Port</span>
-          </span>
+        <a href={`/${locale}#top`} className="flex items-center">
+          <Image
+            src="/services/icon-cargoport-transparent.png"
+            alt="CargoPort"
+            width={165}
+            height={44}
+            style={{
+              filter:
+                "drop-shadow(0 0 3px rgba(255,255,255,0.5)) drop-shadow(0 0 8px rgba(255,255,255,0.25))",
+            }}
+          />
         </a>
 
         <div className="hidden items-center gap-1 md:flex">

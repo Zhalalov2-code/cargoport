@@ -9,7 +9,6 @@ export type ServiceItem = {
 export type SlideItem = { tag: string; title: string; desc: string };
 export type ProcessStep = { n: string; title: string; desc: string };
 export type ContactDetail = { label: string; value: string };
-export type Messenger = { label: string; href: string };
 export type LegalSection = { heading: string; body: string[] };
 
 export type Dictionary = {
@@ -70,8 +69,6 @@ export type Dictionary = {
     titleAccent: string;
     paragraph: string;
     details: ContactDetail[];
-    messengersLabel: string;
-    messengers: Messenger[];
     form: {
       name: string;
       email: string;

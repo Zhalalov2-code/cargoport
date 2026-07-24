@@ -26,11 +26,6 @@ const detailIcons = [
   "M12 7v5l3 3M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z",
 ];
 
-const messengerIcons = [
-  "M20.5 3.5A10 10 0 0 0 3.9 16.5L2 22l5.7-1.8A10 10 0 1 0 20.5 3.5ZM8 8.5c.3-1 1-1.2 1.4-1.2h.6c.3 0 .6.1.8.6l.8 1.9c.1.3 0 .6-.2.8l-.6.7c.5 1.1 1.4 2 2.5 2.5l.7-.6c.2-.2.5-.3.8-.2l1.9.8c.5.2.6.5.6.8v.6c0 .4-.2 1.1-1.2 1.4-1.2.4-2.9-.1-4.7-1.9C9.8 12.9 7.6 10.3 8 8.5Z",
-  "M21 4 3 11l6 2m12-9-4 16-6-6m10-10L9 13",
-];
-
 export default function Contacts({ dict }: { dict: Dictionary["contacts"] }) {
   return (
     <section id="contact" className="relative mx-auto max-w-6xl snap-start px-6 py-28">
@@ -67,28 +62,6 @@ export default function Contacts({ dict }: { dict: Dictionary["contacts"] }) {
                 </li>
               ))}
             </ul>
-
-            <div className="hairline my-6" />
-
-            <div>
-              <div className="text-xs uppercase tracking-wide text-paper/45">
-                {dict.messengersLabel}
-              </div>
-              <div className="mt-3 flex gap-3">
-                {dict.messengers.map((m, i) => (
-                  <a
-                    key={m.label}
-                    href={m.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="glass flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-medium text-paper/80 transition-transform hover:-translate-y-0.5 hover:text-white"
-                  >
-                    <Icon path={messengerIcons[i]} />
-                    {m.label}
-                  </a>
-                ))}
-              </div>
-            </div>
           </div>
         </Reveal>
 

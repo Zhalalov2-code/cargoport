@@ -31,7 +31,7 @@ const dict: Dictionary = {
     ctaSecondary: "Netzwerk ansehen →",
     stats: [
       { value: "Hamburg", label: "unser Standort in Deutschland" },
-      { value: "2 Wege", label: "See und Luft — in die ganze Welt" },
+      { value: "3 Wege", label: "See und Luft — in die ganze Welt" },
       { value: "24/7", label: "erreichbar, Ihre Fracht im Blick" },
     ],
   },
@@ -165,12 +165,7 @@ const dict: Dictionary = {
       { label: "Adresse", value: "Hamburg, Musterstraße 1, 20095" },
       { label: "Telefon", value: "+49 40 000 00 00" },
       { label: "E-Mail", value: "info@cargoport.de" },
-      { label: "Öffnungszeiten", value: "Mo–Fr 9:00–18:00 Uhr (MEZ) · Disposition 24/7" },
-    ],
-    messengersLabel: "Messenger",
-    messengers: [
-      { label: "WhatsApp", href: "https://wa.me/49151000000" },
-      { label: "Telegram", href: "https://t.me/cargoport" },
+      { label: "Öffnungszeiten", value: "Mo–Fr 9:00–18:00 Uhr" },
     ],
     form: {
       name: "Ihr Name",

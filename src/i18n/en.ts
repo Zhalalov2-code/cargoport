@@ -31,7 +31,7 @@ const dict: Dictionary = {
     ctaSecondary: "View network →",
     stats: [
       { value: "Hamburg", label: "our home base in Germany" },
-      { value: "2 modes", label: "sea and air — to anywhere" },
+      { value: "3 modes", label: "sea and air — to anywhere" },
       { value: "24/7", label: "reachable, your cargo tracked" },
     ],
   },
@@ -166,11 +166,6 @@ const dict: Dictionary = {
       { label: "Phone", value: "+49 40 000 00 00" },
       { label: "Email", value: "info@cargoport.de" },
       { label: "Business Hours", value: "Mon–Fri 9:00 AM–6:00 PM (CET) · Dispatch 24/7" },
-    ],
-    messengersLabel: "Messengers",
-    messengers: [
-      { label: "WhatsApp", href: "https://wa.me/49151000000" },
-      { label: "Telegram", href: "https://t.me/cargoport" },
     ],
     form: {
       name: "Your name",
