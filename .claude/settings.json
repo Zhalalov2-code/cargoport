@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(NODE_PATH=\"C:\\\\Users\\\\info\\\\AppData\\\\Local\\\\npm-cache\\\\_npx\\\\e41f203b7505f1fb\\\\node_modules\" node \"C:\\\\Users\\\\info\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-info-Desktop-cargoport-cargoport-site\\\\793be280-feed-4d39-bd21-e7e3d4ea65ad\\\\scratchpad\\\\debug-scroll.js\")",
+      "Bash(lsof -ti:3000 -sTCP:LISTEN)",
+      "Bash(xargs -r kill)"
+    ]
+  }
+}
