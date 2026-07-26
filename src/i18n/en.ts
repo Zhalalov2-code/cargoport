@@ -2,9 +2,9 @@ import type { Dictionary } from "./types";
 
 const dict: Dictionary = {
   meta: {
-    title: "CargoPort — Cargo from Hamburg to Anywhere in the World",
+    title: "CargoPort — Cargo from Any City in Europe to Anywhere in the World",
     description:
-      "CargoPort is a cargo company based in Hamburg. We pick up your freight from any address and deliver it by sea or air across Europe and worldwide. Customs handling and door-to-door delivery included.",
+      "CargoPort is a cargo logistics company based in Vilnius. We pick up your freight from any address in Europe and deliver it by sea or air to any city in the world. Customs handling and door-to-door delivery included.",
   },
   nav: {
     links: [
@@ -17,26 +17,8 @@ const dict: Dictionary = {
     cta: "Request Cargo",
     menuLabel: "Menu",
   },
-  hero: {
-    badge: "Cargo from Hamburg — we pick up and deliver anywhere",
-    headlines: [
-      { lead: "Name the address — ", accent: "we're already on our way" },
-      { lead: "By sea from Hamburg — ", accent: "to anywhere in the world" },
-      { lead: "Air cargo in 2–5 days — ", accent: "wherever you need" },
-      { lead: "We'll pick it up — ", accent: "warehouse or private home" },
-    ],
-    paragraph:
-      "CargoPort is a cargo company based in Hamburg. We pick up your freight from any address in Europe and worldwide, handle the paperwork, and deliver it reliably to the recipient's address — by sea or air, without unnecessary back-and-forth or hidden fees.",
-    ctaPrimary: "Request pickup",
-    ctaSecondary: "View network →",
-    stats: [
-      { value: "Hamburg", label: "our home base in Germany" },
-      { value: "3 modes", label: "sea and air — to anywhere" },
-      { value: "24/7", label: "reachable, your cargo tracked" },
-    ],
-  },
   marquee: {
-    caption: "Partners at the Port of Hamburg and Europe's leading air carriers",
+    caption: "Partners at major ports and airports across Europe",
     partners: [
       "AeroFreight",
       "OceanLine",
@@ -48,6 +30,27 @@ const dict: Dictionary = {
       "OrbitLogix",
     ],
   },
+  philosophy: {
+    eyebrow: "Our Philosophy",
+    title: "Good logistics is invisible — ",
+    titleAccent: "it just works",
+    paragraph:
+      "That's our mission: we treat every shipment like it's our own — no endless back-and-forth, no fine print, no surprises on arrival. CargoPort is built on three principles we hold ourselves to, every single day.",
+    pillars: [
+      {
+        title: "FAST",
+        desc: "We choose the fastest route that makes sense — by sea or air — and give you timelines you can actually plan around.",
+      },
+      {
+        title: "SAFE",
+        desc: "Insured, fully documented, and trackable in real time — your cargo is covered from the first mile to the last.",
+      },
+      {
+        title: "WORLDWIDE",
+        desc: "From Vilnius, we reach virtually every major port and airport on the planet — no unnecessary middlemen along the way.",
+      },
+    ],
+  },
   services: {
     eyebrow: "Cargo Services",
     title: "How it travels — ",
@@ -57,10 +60,10 @@ const dict: Dictionary = {
     items: [
       {
         title: "Ocean Cargo",
-        desc: "Cost-effective for large, heavy shipments: we consolidate your cargo at the Port of Hamburg and ship it by container anywhere in the world.",
+        desc: "Cost-effective for large, heavy shipments: we consolidate your cargo with our partner network at major European ports and ship it by container anywhere in the world.",
         tag: "FCL / LCL",
         features: [
-          "Our own warehouse at the Port of Hamburg",
+          "Partner network at Europe's major ports",
           "Shared or full container",
           "Cheaper than air freight for large volumes",
         ],
@@ -80,7 +83,7 @@ const dict: Dictionary = {
         desc: "Just give us the sender's and recipient's address — we'll pick up the cargo ourselves and bring it exactly where it needs to go.",
         tag: "Door-to-door",
         features: [
-          "Pickup from any address",
+          "Pickup from any address in Europe",
           "Delivery straight to the recipient",
           "One point of contact for the whole route",
         ],
@@ -89,17 +92,17 @@ const dict: Dictionary = {
   },
   globe: {
     eyebrow: "Delivery Network",
-    title: "From Hamburg — ",
+    title: "From Vilnius — ",
     titleAccent: "to anywhere on the planet",
     paragraph:
-      "Spin the globe — and see how CargoPort routes cargo from Hamburg all over the world. Every glowing point is a port, an airport, or an address we've already delivered cargo to.",
+      "Spin the globe — and see how CargoPort routes cargo from any city in Europe to anywhere in the world. Every glowing point is a port, an airport, or an address we've already delivered cargo to.",
     points: [
-      "Based in Hamburg — Europe's gateway for sea and air cargo",
-      "Focused on Europe, but we'll collect cargo anywhere in the world",
-      "24/7 dispatch support in German, English, and Russian",
+      "Headquartered in Vilnius — we collect cargo from any city in Europe",
+      "Focused on Europe, but we'll pick up cargo anywhere in the world",
+      "24/7 dispatch support in Lithuanian, English, and Russian",
     ],
     stats: [
-      { value: "Europe", label: "our main delivery focus" },
+      { value: "Europe", label: "our main pickup focus" },
       { value: "24/7", label: "always reachable for you" },
     ],
   },
@@ -110,7 +113,7 @@ const dict: Dictionary = {
     items: [
       {
         tag: "Ocean Cargo",
-        title: "Containers from the Port of Hamburg to the world",
+        title: "Containers from Europe's ports to the world",
         desc: "Cost-effective for large shipments: we consolidate cargo at the port and ship it by container to any continent.",
       },
       {
@@ -141,7 +144,7 @@ const dict: Dictionary = {
       {
         n: "02",
         title: "We plan the route",
-        desc: "We decide what's more cost-effective — by sea via Hamburg or by air — factoring in timing, budget, and customs requirements.",
+        desc: "We decide what's more cost-effective — by sea or by air — factoring in timing, budget, and customs requirements.",
       },
       {
         n: "03",
@@ -157,15 +160,15 @@ const dict: Dictionary = {
   },
   contacts: {
     eyebrow: "Contact",
-    title: "Reachable from Hamburg — ",
+    title: "Reachable from Vilnius — ",
     titleAccent: "write or call",
     paragraph:
       "We'll reply within one business day and calculate the route for your cargo — by phone, email, or messenger.",
     details: [
-      { label: "Address", value: "Hamburg, Musterstraße 1, 20095" },
-      { label: "Phone", value: "+49 40 000 00 00" },
-      { label: "Email", value: "info@cargoport.de" },
-      { label: "Business Hours", value: "Mon–Fri 9:00 AM–6:00 PM (CET) · Dispatch 24/7" },
+      { label: "Address", value: "Pavyzdžio g. 1, LT-01100 Vilnius" },
+      { label: "Phone", value: "+370 5 210 0000" },
+      { label: "Email", value: "info@cargoport.lt" },
+      { label: "Business Hours", value: "Mon–Fri 9:00 AM–6:00 PM (EET) · Dispatch 24/7" },
     ],
     form: {
       name: "Your name",
@@ -178,7 +181,7 @@ const dict: Dictionary = {
   },
   footer: {
     tagline:
-      "Cargo company based in Hamburg. We pick up your freight from any address and deliver it by sea or air anywhere in the world.",
+      "Cargo logistics company based in Vilnius. We pick up your freight from any address in Europe and deliver it by sea or air anywhere in the world.",
     servicesTitle: "Services",
     services: ["Ocean Cargo", "Air Cargo", "Address Pickup"],
     navTitle: "Navigation",
@@ -194,7 +197,7 @@ const dict: Dictionary = {
       { label: "Privacy Policy", href: "/datenschutz" },
       { label: "Contact", href: "#contact" },
     ],
-    copyright: "© 2026 CargoPort. Hamburg, Germany. All rights reserved.",
+    copyright: "© 2026 CargoPort. Vilnius, Lithuania. All rights reserved.",
     cookieSettings: "Cookie settings",
   },
   cookie: {
@@ -208,14 +211,14 @@ const dict: Dictionary = {
   legalPages: {
     backHome: "← Back to homepage",
     impressum: {
-      title: "Legal Notice (Impressum)",
+      title: "Legal Notice",
       sections: [
         {
-          heading: "Information pursuant to § 5 TMG",
+          heading: "Company details",
           body: [
-            "[PLEASE FILL IN: Full legal company name, e.g. CargoPort GmbH]",
+            "[PLEASE FILL IN: Full legal company name, e.g. UAB CargoPort]",
             "[PLEASE FILL IN: Street and house number]",
-            "Hamburg, Musterstraße 1, 20095, Germany",
+            "Vilnius, LT-01100, Lithuania",
           ],
         },
         {
@@ -224,24 +227,21 @@ const dict: Dictionary = {
         },
         {
           heading: "Contact",
-          body: ["Phone: +49 40 000 00 00", "Email: info@cargoport.de"],
+          body: ["Phone: +370 5 210 0000", "Email: info@cargoport.lt"],
         },
         {
-          heading: "Commercial register",
+          heading: "Register entry",
           body: [
-            "Entered in the commercial register.",
-            "Register court: [PLEASE FILL IN]",
-            "Register number: [PLEASE FILL IN, e.g. HRB 000000]",
+            "Registered with the Register of Legal Entities of the Republic of Lithuania (State Enterprise Centre of Registers).",
+            "Legal entity code: [PLEASE FILL IN]",
           ],
         },
         {
-          heading: "VAT ID",
-          body: [
-            "VAT identification number pursuant to §27a of the German VAT Act: [PLEASE FILL IN, e.g. DE000000000]",
-          ],
+          heading: "VAT number",
+          body: ["VAT payer code: [PLEASE FILL IN, e.g. LT000000000]"],
         },
         {
-          heading: "Responsible for content pursuant to § 55 (2) RStV",
+          heading: "Responsible for content",
           body: ["[PLEASE FILL IN: Name and address as above]"],
         },
         {
@@ -254,7 +254,7 @@ const dict: Dictionary = {
         {
           heading: "Liability for content",
           body: [
-            "As a service provider, we are responsible for our own content on these pages in accordance with general law pursuant to § 7 (1) TMG. However, pursuant to §§ 8 to 10 TMG, we are not obliged to monitor transmitted or stored third-party information or to investigate circumstances that indicate illegal activity.",
+            "As a service provider, we are responsible for our own content on these pages in accordance with general law. However, we are not obliged to monitor transmitted or stored third-party information, nor to actively search for circumstances that indicate illegal activity.",
           ],
         },
         {
@@ -272,15 +272,15 @@ const dict: Dictionary = {
           heading: "1. Data controller",
           body: [
             "The party responsible for data processing on this website is:",
-            "[PLEASE FILL IN: Company name], Hamburg, Musterstraße 1, 20095, Germany",
-            "Email: info@cargoport.de · Phone: +49 40 000 00 00",
+            "[PLEASE FILL IN: Company name], Vilnius, Lithuania",
+            "Email: info@cargoport.lt · Phone: +370 5 210 0000",
           ],
         },
         {
           heading: "2. General information on data processing",
           body: [
             "We process personal data of our users only to the extent necessary to provide a functioning website along with our content and services.",
-            "Processing is based on Art. 6 (1) GDPR — in particular for the performance of a contract or pre-contractual measures (lit. b), or on the basis of your consent (lit. a).",
+            "Processing is based on Art. 6(1) of the GDPR (EU 2016/679) — in particular for the performance of a contract or pre-contractual measures (point b), or on the basis of your consent (point a).",
           ],
         },
         {
@@ -309,7 +309,7 @@ const dict: Dictionary = {
           heading: "6. Contact form",
           body: [
             "If you send us inquiries via the contact form, the information you provide, including the contact details given there, will be stored by us in order to process your request and in case of follow-up questions.",
-            "We do not share this data without your consent. Processing of data entered into the contact form is based on your consent (Art. 6 (1)(a) GDPR).",
+            "We do not share this data without your consent. Processing of data entered into the contact form is based on your consent (Art. 6(1)(a) GDPR).",
           ],
         },
         {

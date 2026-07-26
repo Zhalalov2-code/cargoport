@@ -1,10 +1,10 @@
 import type { Locale } from "./config";
 import type { Dictionary } from "./types";
-import de from "./de";
+import lt from "./lt";
 import en from "./en";
 
-const dictionaries: Record<Locale, Dictionary> = { de, en };
+const dictionaries: Record<Locale, Dictionary> = { lt, en };
 
 export function getDictionary(locale: Locale): Dictionary {
-  return dictionaries[locale] ?? dictionaries.de;
+  return dictionaries[locale] ?? dictionaries.lt;
 }

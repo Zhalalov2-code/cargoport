@@ -23,7 +23,7 @@ export default function Footer({
   ];
 
   return (
-    <footer className="relative mt-10 border-t border-white/5 px-6 pb-10 pt-16">
+    <footer className="relative mt-10 border-t border-navy/10 px-6 pb-10 pt-16">
       <div className="mx-auto max-w-6xl">
         <div className="grid gap-10 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
           <div>
@@ -33,24 +33,20 @@ export default function Footer({
                 alt="CargoPort"
                 width={209}
                 height={56}
-                style={{
-                  filter:
-                    "drop-shadow(0 0 3px rgba(255,255,255,0.5)) drop-shadow(0 0 8px rgba(255,255,255,0.25))",
-                }}
               />
             </a>
-            <p className="mt-4 max-w-xs text-sm text-paper/55">{dict.tagline}</p>
+            <p className="mt-4 max-w-xs text-sm text-navy/55">{dict.tagline}</p>
           </div>
 
           {cols.map((c) => (
             <div key={c.title}>
-              <h4 className="text-sm font-semibold text-white">{c.title}</h4>
+              <h4 className="text-sm font-semibold text-navy">{c.title}</h4>
               <ul className="mt-4 space-y-2.5">
                 {c.links.map((l) => (
                   <li key={l.label}>
                     <a
                       href={l.href}
-                      className="text-sm text-paper/55 transition-colors hover:text-sky-soft"
+                      className="text-sm text-navy/55 transition-colors hover:text-azure"
                     >
                       {l.label}
                     </a>
@@ -63,7 +59,7 @@ export default function Footer({
 
         <div className="hairline my-10" />
 
-        <div className="flex flex-col items-center justify-between gap-4 text-xs text-paper/45 sm:flex-row">
+        <div className="flex flex-col items-center justify-between gap-4 text-xs text-navy/45 sm:flex-row">
           <p>{dict.copyright}</p>
           <CookieSettingsButton label={dict.cookieSettings} />
         </div>

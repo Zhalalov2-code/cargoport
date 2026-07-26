@@ -9,7 +9,7 @@ export default function CookieSettingsButton({ label }: { label: string }) {
       onClick={() =>
         window.dispatchEvent(new Event(OPEN_COOKIE_SETTINGS_EVENT))
       }
-      className="text-xs text-paper/45 underline-offset-2 transition-colors hover:text-sky-soft hover:underline"
+      className="text-xs text-navy/45 underline-offset-2 transition-colors hover:text-azure hover:underline"
     >
       {label}
     </button>

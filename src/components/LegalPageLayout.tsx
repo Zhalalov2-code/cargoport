@@ -17,7 +17,7 @@ export default function LegalPageLayout({
     <div className="relative mx-auto max-w-3xl px-6 pb-28 pt-40">
       <Link
         href={`/${locale}`}
-        className="text-sm text-sky-soft transition-colors hover:text-white"
+        className="text-sm text-azure transition-colors hover:text-navy"
       >
         {backHome}
       </Link>
@@ -29,10 +29,10 @@ export default function LegalPageLayout({
       <div className="mt-12 space-y-10">
         {sections.map((s) => (
           <section key={s.heading}>
-            <h2 className="text-lg font-semibold text-white">{s.heading}</h2>
+            <h2 className="text-lg font-semibold text-navy">{s.heading}</h2>
             <div className="mt-3 space-y-2">
               {s.body.map((p, i) => (
-                <p key={i} className="text-sm leading-relaxed text-paper/65">
+                <p key={i} className="text-sm leading-relaxed text-navy/65">
                   {p}
                 </p>
               ))}

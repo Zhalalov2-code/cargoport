@@ -8,6 +8,7 @@ export type ServiceItem = {
 };
 export type SlideItem = { tag: string; title: string; desc: string };
 export type ProcessStep = { n: string; title: string; desc: string };
+export type PhilosophyPillar = { title: string; desc: string };
 export type ContactDetail = { label: string; value: string };
 export type LegalSection = { heading: string; body: string[] };
 
@@ -21,17 +22,16 @@ export type Dictionary = {
     cta: string;
     menuLabel: string;
   };
-  hero: {
-    badge: string;
-    headlines: { lead: string; accent: string }[];
-    paragraph: string;
-    ctaPrimary: string;
-    ctaSecondary: string;
-    stats: Stat[];
-  };
   marquee: {
     caption: string;
     partners: string[];
+  };
+  philosophy: {
+    eyebrow: string;
+    title: string;
+    titleAccent: string;
+    paragraph: string;
+    pillars: PhilosophyPillar[];
   };
   services: {
     eyebrow: string;

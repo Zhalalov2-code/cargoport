@@ -20,7 +20,7 @@ export default function LanguageSwitcher({ locale }: { locale: Locale }) {
             title={localeNames[l]}
             aria-current={active ? "true" : undefined}
             className={`rounded-md px-1.5 py-1 uppercase tracking-wide transition-colors ${
-              active ? "text-white" : "text-paper/45 hover:text-white"
+              active ? "text-navy" : "text-navy/45 hover:text-navy"
             }`}
           >
             {l}

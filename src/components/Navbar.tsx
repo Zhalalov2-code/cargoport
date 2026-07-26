@@ -24,7 +24,11 @@ export default function Navbar({
   }, []);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 flex justify-center px-4 pt-4">
+    <header
+      className={`fixed inset-x-0 top-0 z-50 flex justify-center px-4 pt-4 transition-opacity duration-500 ${
+        scrolled ? "opacity-100" : "pointer-events-none opacity-0"
+      }`}
+    >
       <nav
         className={`glass-nav glass-sheen flex w-full max-w-6xl items-center justify-between rounded-2xl px-5 transition-all duration-500 ${
           scrolled ? "py-2.5" : "py-3.5"
@@ -34,12 +38,8 @@ export default function Navbar({
           <Image
             src="/services/icon-cargoport-transparent.png"
             alt="CargoPort"
-            width={165}
-            height={44}
-            style={{
-              filter:
-                "drop-shadow(0 0 3px rgba(255,255,255,0.5)) drop-shadow(0 0 8px rgba(255,255,255,0.25))",
-            }}
+            width={160}
+            height={43}
           />
         </a>
 
@@ -48,7 +48,7 @@ export default function Navbar({
             <a
               key={l.href}
               href={l.href}
-              className="rounded-lg px-3.5 py-2 text-sm text-paper/70 transition-colors hover:bg-white/5 hover:text-white"
+              className="rounded-lg px-3.5 py-2 text-sm text-navy/70 transition-colors hover:bg-navy/5 hover:text-navy"
             >
               {l.label}
             </a>
@@ -59,14 +59,14 @@ export default function Navbar({
           <LanguageSwitcher locale={locale} />
           <a
             href="#contact"
-            className="glass glass-sheen hidden rounded-xl px-4 py-2 text-sm font-medium text-white transition-transform hover:-translate-y-0.5 sm:block"
+            className="glass-strong glass-sheen hidden rounded-xl px-4 py-2 text-sm font-medium text-navy transition-transform hover:-translate-y-0.5 sm:block"
           >
             {dict.cta}
           </a>
           <button
             aria-label={dict.menuLabel}
             onClick={() => setOpen((v) => !v)}
-            className="flex h-9 w-9 items-center justify-center rounded-lg text-white md:hidden"
+            className="flex h-9 w-9 items-center justify-center rounded-lg text-navy md:hidden"
           >
             <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2">
               {open ? <path d="M6 6l12 12M6 18L18 6" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
@@ -82,7 +82,7 @@ export default function Navbar({
               key={l.href}
               href={l.href}
               onClick={() => setOpen(false)}
-              className="rounded-lg px-4 py-3 text-sm text-paper/80 hover:bg-white/5"
+              className="rounded-lg px-4 py-3 text-sm text-navy/80 hover:bg-navy/5"
             >
               {l.label}
             </a>
@@ -90,7 +90,7 @@ export default function Navbar({
           <a
             href="#contact"
             onClick={() => setOpen(false)}
-            className="glass-strong mt-1 rounded-lg px-4 py-3 text-center text-sm font-medium"
+            className="glass-strong mt-1 rounded-lg px-4 py-3 text-center text-sm font-medium text-navy"
           >
             {dict.cta}
           </a>

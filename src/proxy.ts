@@ -2,16 +2,6 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { defaultLocale, locales } from "@/i18n/config";
 
-function pickLocale(request: NextRequest): string {
-  const acceptLanguage = request.headers.get("accept-language") ?? "";
-  // Немецкий — язык по умолчанию; на английский переключаем только если
-  // браузер явно предпочитает en и не упоминает de вообще.
-  const prefersEnglish = /en/i.test(acceptLanguage);
-  const prefersGerman = /de/i.test(acceptLanguage);
-  if (prefersEnglish && !prefersGerman) return "en";
-  return defaultLocale;
-}
-
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
@@ -20,9 +10,11 @@ export function proxy(request: NextRequest) {
   );
   if (hasLocale) return NextResponse.next();
 
-  const locale = pickLocale(request);
+  // Литовский — главный язык сайта: всегда открываем его по умолчанию,
+  // независимо от языка браузера. Переключение на английский — только
+  // вручную, через переключатель языка.
   const url = request.nextUrl.clone();
-  url.pathname = `/${locale}${pathname === "/" ? "" : pathname}`;
+  url.pathname = `/${defaultLocale}${pathname === "/" ? "" : pathname}`;
   return NextResponse.redirect(url);
 }
 

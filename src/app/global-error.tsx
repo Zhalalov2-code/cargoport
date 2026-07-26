@@ -14,7 +14,7 @@ export default function GlobalError({
   }, [error]);
 
   return (
-    <html lang="de">
+    <html lang="lt">
       <body
         style={{
           margin: 0,
@@ -38,10 +38,10 @@ export default function GlobalError({
               color: "transparent",
             }}
           >
-            Verbindung unterbrochen
+            Ryšys nutrūko
           </div>
           <p style={{ marginTop: 12, color: "rgba(245,249,255,0.6)" }}>
-            Etwas ist schiefgelaufen. Bitte laden Sie die Seite neu.
+            Kažkas nutiko ne taip. Prašome perkrauti puslapį.
           </p>
           <button
             onClick={() => reset()}
@@ -57,7 +57,7 @@ export default function GlobalError({
               fontWeight: 600,
             }}
           >
-            Neu laden
+            Perkrauti
           </button>
         </div>
       </body>

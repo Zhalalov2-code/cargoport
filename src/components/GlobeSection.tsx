@@ -16,24 +16,24 @@ export default function GlobeSection({ dict }: { dict: Dictionary["globe"] }) {
       />
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-2">
         <Reveal>
-          <p className="text-sm font-medium uppercase tracking-[0.25em] text-sky">
+          <p className="text-sm font-medium uppercase tracking-[0.25em] text-azure">
             {dict.eyebrow}
           </p>
           <h2 className="mt-4 text-4xl font-semibold tracking-tight sm:text-5xl">
             {dict.title}
-            <span className="text-gradient">{dict.titleAccent}</span>
+            <span className="text-gradient-ink">{dict.titleAccent}</span>
           </h2>
-          <p className="mt-5 max-w-lg text-paper/65">{dict.paragraph}</p>
+          <p className="mt-5 max-w-lg text-navy/65">{dict.paragraph}</p>
 
           <ul className="mt-8 space-y-3">
             {dict.points.map((p) => (
               <li key={p} className="flex items-start gap-3">
-                <span className="glass mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-sky-soft">
+                <span className="glass mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-gray-600">
                   <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M5 12l5 5L20 6" />
                   </svg>
                 </span>
-                <span className="text-sm text-paper/80">{p}</span>
+                <span className="text-sm text-navy/80">{p}</span>
               </li>
             ))}
           </ul>
@@ -41,8 +41,8 @@ export default function GlobeSection({ dict }: { dict: Dictionary["globe"] }) {
           <div className="mt-10 flex gap-3">
             {dict.stats.map((s) => (
               <div key={s.label} className="glass rounded-2xl px-5 py-4">
-                <div className="text-2xl font-semibold text-white">{s.value}</div>
-                <div className="text-xs text-paper/55">{s.label}</div>
+                <div className="text-2xl font-semibold text-navy">{s.value}</div>
+                <div className="text-xs text-navy/55">{s.label}</div>
               </div>
             ))}
           </div>

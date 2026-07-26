@@ -50,12 +50,12 @@ export default function PhotoSlides({ dict }: { dict: Dictionary["slides"] }) {
   return (
     <section id="slides" className="relative mx-auto max-w-6xl snap-start px-6 py-28">
       <Reveal>
-        <p className="text-center text-sm font-medium uppercase tracking-[0.25em] text-sky">
+        <p className="text-center text-sm font-medium uppercase tracking-[0.25em] text-azure">
           {dict.eyebrow}
         </p>
         <h2 className="mx-auto mt-4 max-w-3xl text-center text-4xl font-semibold tracking-tight sm:text-5xl">
           {dict.title}
-          <span className="text-gradient">{dict.titleAccent}</span>
+          <span className="text-gradient-ink">{dict.titleAccent}</span>
         </h2>
       </Reveal>
 
@@ -109,13 +109,13 @@ export default function PhotoSlides({ dict }: { dict: Dictionary["slides"] }) {
                   transition={{ duration: 0.5 }}
                   className="glass-strong max-w-lg rounded-2xl p-5"
                 >
-                  <span className="inline-block rounded-full bg-sky/20 px-3 py-1 text-xs font-medium text-sky-soft">
+                  <span className="inline-block rounded-full bg-azure/10 px-3 py-1 text-xs font-medium text-azure">
                     {active.tag}
                   </span>
-                  <h3 className="mt-3 text-xl font-semibold text-white sm:text-2xl">
+                  <h3 className="mt-3 text-xl font-semibold text-navy sm:text-2xl">
                     {active.title}
                   </h3>
-                  <p className="mt-2 text-sm text-paper/75">{active.desc}</p>
+                  <p className="mt-2 text-sm text-navy/75">{active.desc}</p>
                 </motion.div>
               </AnimatePresence>
 
@@ -123,14 +123,14 @@ export default function PhotoSlides({ dict }: { dict: Dictionary["slides"] }) {
                 <button
                   aria-label={dict.prevLabel}
                   onClick={() => go(-1)}
-                  className="glass flex h-11 w-11 items-center justify-center rounded-full text-white transition-transform hover:-translate-y-0.5"
+                  className="glass flex h-11 w-11 items-center justify-center rounded-full text-navy transition-transform hover:-translate-y-0.5"
                 >
                   <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 18l-6-6 6-6" /></svg>
                 </button>
                 <button
                   aria-label={dict.nextLabel}
                   onClick={() => go(1)}
-                  className="glass flex h-11 w-11 items-center justify-center rounded-full text-white transition-transform hover:-translate-y-0.5"
+                  className="glass flex h-11 w-11 items-center justify-center rounded-full text-navy transition-transform hover:-translate-y-0.5"
                 >
                   <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 18l6-6-6-6" /></svg>
                 </button>
@@ -149,7 +149,7 @@ export default function PhotoSlides({ dict }: { dict: Dictionary["slides"] }) {
                 style={{
                   width: i === index ? 40 : 16,
                   background:
-                    i === index ? "transparent" : "rgba(255,255,255,0.18)",
+                    i === index ? "transparent" : "rgba(10,20,53,0.18)",
                 }}
               >
                 {i === index && (
@@ -158,7 +158,7 @@ export default function PhotoSlides({ dict }: { dict: Dictionary["slides"] }) {
                     initial={{ width: "0%" }}
                     animate={{ width: "100%" }}
                     transition={{ duration: 5, ease: "linear" }}
-                    className="absolute inset-y-0 left-0 rounded-full bg-gradient-to-r from-sky to-sky-soft"
+                    className="absolute inset-y-0 left-0 rounded-full bg-gradient-to-r from-azure to-sky"
                   />
                 )}
               </button>

@@ -18,7 +18,7 @@ export async function generateMetadata({
     title: dict.legalPages.impressum.title,
     alternates: {
       canonical: `/${locale}/impressum`,
-      languages: { de: "/de/impressum", en: "/en/impressum", "x-default": "/de/impressum" },
+      languages: { lt: "/lt/impressum", en: "/en/impressum", "x-default": "/lt/impressum" },
     },
     robots: { index: true, follow: true },
   };

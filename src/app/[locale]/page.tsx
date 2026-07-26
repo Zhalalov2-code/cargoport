@@ -2,6 +2,7 @@ import { locales, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import Hero from "@/components/Hero";
 import Marquee from "@/components/Marquee";
+import Philosophy from "@/components/Philosophy";
 import Services from "@/components/Services";
 import GlobeSection from "@/components/GlobeSection";
 import PhotoSlides from "@/components/PhotoSlides";
@@ -22,8 +23,9 @@ export default async function Home({
 
   return (
     <main className="relative flex-1">
-      <Hero dict={dict.hero} />
+      <Hero locale={locale as Locale} />
       <Marquee dict={dict.marquee} />
+      <Philosophy dict={dict.philosophy} />
       <Services dict={dict.services} />
       <GlobeSection dict={dict.globe} />
       <PhotoSlides dict={dict.slides} />

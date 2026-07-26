@@ -7,12 +7,12 @@ export default function Process({ dict }: { dict: Dictionary["process"] }) {
   return (
     <section id="process" className="relative mx-auto max-w-6xl snap-start px-6 py-28">
       <Reveal>
-        <p className="text-center text-sm font-medium uppercase tracking-[0.25em] text-sky">
+        <p className="text-center text-sm font-medium uppercase tracking-[0.25em] text-azure">
           {dict.eyebrow}
         </p>
         <h2 className="mx-auto mt-4 max-w-3xl text-center text-4xl font-semibold tracking-tight sm:text-5xl">
           {dict.title}
-          <span className="text-gradient">{dict.titleAccent}</span>
+          <span className="text-gradient-ink">{dict.titleAccent}</span>
         </h2>
       </Reveal>
 
@@ -29,11 +29,11 @@ export default function Process({ dict }: { dict: Dictionary["process"] }) {
                 }`}
               >
                 <article className="glass glass-sheen relative w-full rounded-3xl p-7 md:w-[46%]">
-                  <span className="text-5xl font-bold text-white/10">{s.n}</span>
-                  <h3 className="-mt-6 text-xl font-semibold text-white">
+                  <span className="text-5xl font-bold text-navy/10">{s.n}</span>
+                  <h3 className="-mt-6 text-xl font-semibold text-navy">
                     {s.title}
                   </h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-paper/60">
+                  <p className="mt-2.5 text-sm leading-relaxed text-navy/60">
                     {s.desc}
                   </p>
                 </article>

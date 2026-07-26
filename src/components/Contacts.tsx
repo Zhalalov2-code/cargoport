@@ -30,14 +30,14 @@ export default function Contacts({ dict }: { dict: Dictionary["contacts"] }) {
   return (
     <section id="contact" className="relative mx-auto max-w-6xl snap-start px-6 py-28">
       <Reveal>
-        <p className="text-center text-sm font-medium uppercase tracking-[0.25em] text-sky">
+        <p className="text-center text-sm font-medium uppercase tracking-[0.25em] text-azure">
           {dict.eyebrow}
         </p>
         <h2 className="mx-auto mt-4 max-w-3xl text-center text-4xl font-semibold tracking-tight sm:text-5xl">
           {dict.title}
-          <span className="text-gradient">{dict.titleAccent}</span>
+          <span className="text-gradient-ink">{dict.titleAccent}</span>
         </h2>
-        <p className="mx-auto mt-5 max-w-2xl text-center text-paper/60">
+        <p className="mx-auto mt-5 max-w-2xl text-center text-navy/60">
           {dict.paragraph}
         </p>
       </Reveal>
@@ -48,14 +48,14 @@ export default function Contacts({ dict }: { dict: Dictionary["contacts"] }) {
             <ul className="space-y-5">
               {dict.details.map((d, i) => (
                 <li key={d.label} className="flex items-start gap-4">
-                  <span className="glass flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl text-sky-soft">
+                  <span className="glass flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl text-gray-600">
                     <Icon path={detailIcons[i]} />
                   </span>
                   <div>
-                    <div className="text-xs uppercase tracking-wide text-paper/45">
+                    <div className="text-xs uppercase tracking-wide text-navy/45">
                       {d.label}
                     </div>
-                    <div className="mt-0.5 text-sm font-medium text-white/90">
+                    <div className="mt-0.5 text-sm font-medium text-navy/90">
                       {d.value}
                     </div>
                   </div>
@@ -75,28 +75,28 @@ export default function Contacts({ dict }: { dict: Dictionary["contacts"] }) {
                 type="text"
                 required
                 placeholder={dict.form.name}
-                className="glass rounded-xl px-5 py-3.5 text-sm text-white placeholder:text-paper/40 focus:outline-none focus:ring-2 focus:ring-sky/40"
+                className="glass rounded-xl px-5 py-3.5 text-sm text-navy placeholder:text-navy/40 focus:outline-none focus:ring-2 focus:ring-sky/40"
               />
               <input
                 type="email"
                 required
                 placeholder={dict.form.email}
-                className="glass rounded-xl px-5 py-3.5 text-sm text-white placeholder:text-paper/40 focus:outline-none focus:ring-2 focus:ring-sky/40"
+                className="glass rounded-xl px-5 py-3.5 text-sm text-navy placeholder:text-navy/40 focus:outline-none focus:ring-2 focus:ring-sky/40"
               />
             </div>
             <textarea
               required
               rows={5}
               placeholder={dict.form.message}
-              className="glass flex-1 resize-none rounded-xl px-5 py-3.5 text-sm text-white placeholder:text-paper/40 focus:outline-none focus:ring-2 focus:ring-sky/40"
+              className="glass flex-1 resize-none rounded-xl px-5 py-3.5 text-sm text-navy placeholder:text-navy/40 focus:outline-none focus:ring-2 focus:ring-sky/40"
             />
             <button
               type="submit"
-              className="glass-strong glass-sheen self-start rounded-xl px-7 py-3.5 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5"
+              className="glass-strong glass-sheen self-start rounded-xl px-7 py-3.5 text-sm font-semibold text-navy transition-transform hover:-translate-y-0.5"
             >
               {dict.form.submit}
             </button>
-            <p className="text-xs text-paper/40">{dict.form.disclaimer}</p>
+            <p className="text-xs text-navy/40">{dict.form.disclaimer}</p>
           </form>
         </Reveal>
       </div>

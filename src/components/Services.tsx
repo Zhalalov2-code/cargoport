@@ -52,14 +52,14 @@ export default function Services({ dict }: { dict: Dictionary["services"] }) {
   return (
     <section id="services" className="relative mx-auto max-w-6xl snap-start px-6 py-28">
       <Reveal>
-        <p className="text-center text-sm font-medium uppercase tracking-[0.25em] text-sky">
+        <p className="text-center text-sm font-medium uppercase tracking-[0.25em] text-azure">
           {dict.eyebrow}
         </p>
         <h2 className="mx-auto mt-4 max-w-3xl text-center text-4xl font-semibold tracking-tight sm:text-5xl">
           {dict.title}
-          <span className="text-gradient">{dict.titleAccent}</span>
+          <span className="text-gradient-ink">{dict.titleAccent}</span>
         </h2>
-        <p className="mx-auto mt-5 max-w-2xl text-center text-paper/60">
+        <p className="mx-auto mt-5 max-w-2xl text-center text-navy/60">
           {dict.subtitle}
         </p>
       </Reveal>
@@ -80,11 +80,11 @@ export default function Services({ dict }: { dict: Dictionary["services"] }) {
                 <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/25 to-transparent" />
                 <div className="absolute inset-0 bg-gradient-to-br from-azure/25 via-transparent to-sky/10" />
                 {/* тег в углу */}
-                <span className="glass absolute right-4 top-4 rounded-full px-3 py-1 text-xs font-medium text-sky-soft">
+                <span className="glass absolute right-4 top-4 rounded-full px-3 py-1 text-xs font-medium text-azure">
                   {s.tag}
                 </span>
                 {/* иконка-бейдж поверх фото */}
-                <div className="glass-strong absolute bottom-3 left-4 flex h-11 w-11 items-center justify-center rounded-2xl text-sky-soft">
+                <div className="glass-strong absolute bottom-3 left-4 flex h-11 w-11 items-center justify-center rounded-2xl text-gray-600">
                   <Icon path={media[i].icon} />
                 </div>
               </div>
@@ -98,8 +98,8 @@ export default function Services({ dict }: { dict: Dictionary["services"] }) {
                       "radial-gradient(circle, rgba(56,189,248,0.35), transparent 70%)",
                   }}
                 />
-                <h3 className="text-xl font-semibold text-white">{s.title}</h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-paper/60">
+                <h3 className="text-xl font-semibold text-navy">{s.title}</h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-navy/60">
                   {s.desc}
                 </p>
 
@@ -108,10 +108,10 @@ export default function Services({ dict }: { dict: Dictionary["services"] }) {
                 <ul className="mt-auto space-y-2.5">
                   {s.features.map((f) => (
                     <li key={f} className="flex items-start gap-2.5">
-                      <span className="glass mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-sky-soft">
+                      <span className="glass mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-gray-600">
                         <Check />
                       </span>
-                      <span className="text-sm text-paper/75">{f}</span>
+                      <span className="text-sm text-navy/75">{f}</span>
                     </li>
                   ))}
                 </ul>

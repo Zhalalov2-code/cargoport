@@ -32,72 +32,76 @@ html {
 }
 
 body {
-  background: var(--void);
-  color: var(--white);
+  background: #ffffff;
+  color: var(--navy);
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
 
-/* ---- Liquid Glass ---- */
+/* ---- Белое матовое стекло (frosted glass) ----
+   Светлые полупрозрачные поверхности поверх тёмного космического фона —
+   тёмное лого и тёмный текст на них читаются сами по себе, без подложек. */
 .glass {
   background: linear-gradient(
     135deg,
-    rgba(255, 255, 255, 0.09) 0%,
-    rgba(255, 255, 255, 0.02) 100%
+    rgba(255, 255, 255, 0.9) 0%,
+    rgba(255, 255, 255, 0.72) 100%
   );
-  backdrop-filter: blur(20px) saturate(160%);
-  -webkit-backdrop-filter: blur(20px) saturate(160%);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(10, 20, 53, 0.08);
   box-shadow:
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.18),
-    inset 0 -1px 0 0 rgba(56, 189, 248, 0.06),
-    0 20px 60px -20px rgba(3, 7, 19, 0.8);
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.9),
+    0 1px 2px 0 rgba(10, 20, 53, 0.04),
+    0 24px 48px -24px rgba(10, 20, 53, 0.25);
 }
 
-/* чуть плотнее обычного .glass — специально для навбара, чтобы он не
-   терялся на ярком/светлом фоне (видео, фото) */
+/* чуть плотнее обычного .glass — специально для навбара: он "плавающий"
+   (fixed) и должен одинаково хорошо читаться и над тёмным видео Hero,
+   и над белыми секциями ниже */
 .glass-nav {
   background: linear-gradient(
     135deg,
-    rgba(255, 255, 255, 0.13) 0%,
-    rgba(3, 7, 19, 0.6) 100%
+    rgba(255, 255, 255, 0.95) 0%,
+    rgba(255, 255, 255, 0.85) 100%
   );
-  backdrop-filter: blur(22px) saturate(160%);
-  -webkit-backdrop-filter: blur(22px) saturate(160%);
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(22px) saturate(180%);
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  border: 1px solid rgba(10, 20, 53, 0.1);
   box-shadow:
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.24),
-    inset 0 -1px 0 0 rgba(56, 189, 248, 0.08),
-    0 20px 60px -20px rgba(3, 7, 19, 0.9);
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.95),
+    0 10px 30px -12px rgba(10, 20, 53, 0.3);
 }
 
 /* почти непрозрачная — для мобильного выпадающего меню поверх Hero: там
    крупный светлый заголовок просвечивал сквозь обычный .glass-nav и мешал
    читать пункты меню */
 .glass-menu {
-  background: rgba(3, 7, 19, 0.94);
-  backdrop-filter: blur(28px) saturate(160%);
-  -webkit-backdrop-filter: blur(28px) saturate(160%);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border: 1px solid rgba(10, 20, 53, 0.1);
   box-shadow:
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.18),
-    0 25px 70px -25px rgba(3, 7, 19, 0.95);
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.9),
+    0 25px 60px -25px rgba(10, 20, 53, 0.35);
 }
 
+/* акцентные поверхности (основной CTA, бейджи) — серое liquid glass,
+   плотнее и заметнее обычного .glass, но остаётся стеклом, а не заливкой */
 .glass-strong {
   background: linear-gradient(
     135deg,
-    rgba(56, 189, 248, 0.12) 0%,
-    rgba(255, 255, 255, 0.04) 60%,
-    rgba(37, 99, 235, 0.08) 100%
+    rgba(228, 231, 237, 0.8) 0%,
+    rgba(196, 201, 212, 0.6) 100%
   );
-  backdrop-filter: blur(28px) saturate(180%);
-  -webkit-backdrop-filter: blur(28px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(24px) saturate(140%);
+  -webkit-backdrop-filter: blur(24px) saturate(140%);
+  border: 1px solid rgba(10, 20, 53, 0.12);
   box-shadow:
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.22),
-    0 30px 80px -30px rgba(3, 7, 19, 0.9);
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.65),
+    0 1px 2px 0 rgba(10, 20, 53, 0.05),
+    0 20px 45px -20px rgba(10, 20, 53, 0.35);
 }
 
 /* блик, скользящий по стеклу */
@@ -115,7 +119,7 @@ body {
   background: linear-gradient(
     115deg,
     transparent 0%,
-    rgba(255, 255, 255, 0.14) 50%,
+    rgba(125, 211, 248, 0.35) 50%,
     transparent 100%
   );
   transform: skewX(-18deg);
@@ -127,6 +131,7 @@ body {
 }
 
 /* ---- Градиентный текст ---- */
+/* для Hero — тёмный космический фон, поэтому старт со светлого */
 .text-gradient {
   background: linear-gradient(120deg, #ffffff 0%, #7dd3fc 45%, #38bdf8 100%);
   -webkit-background-clip: text;
@@ -134,16 +139,22 @@ body {
   color: transparent;
 }
 
-/* ---- Космический фон со звёздами ---- */
-@keyframes twinkle {
-  0%,
-  100% {
-    opacity: 0.15;
-  }
-  50% {
-    opacity: 1;
-  }
+/* акцентное слово в заголовках на белом фоне — эффект "liquid glass":
+   тёмно-синий с серебристым бликом, без синего цвета */
+.text-gradient-ink {
+  background: linear-gradient(
+    100deg,
+    var(--navy) 0%,
+    #7a8296 38%,
+    #eef1f6 50%,
+    #7a8296 62%,
+    var(--navy) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
+
 @keyframes float-slow {
   0%,
   100% {
@@ -159,17 +170,6 @@ body {
   }
   to {
     transform: translateX(-50%);
-  }
-}
-@keyframes aurora {
-  0% {
-    transform: translate(-10%, -10%) rotate(0deg);
-  }
-  50% {
-    transform: translate(10%, 10%) rotate(180deg);
-  }
-  100% {
-    transform: translate(-10%, -10%) rotate(360deg);
   }
 }
 @keyframes kenburns-a {
@@ -195,26 +195,23 @@ body {
   animation: kenburns-b 7s ease-out forwards;
 }
 
-@keyframes shoot {
-  0% {
-    transform: translate(0, 0) rotate(215deg);
-    opacity: 0;
-  }
-  8% {
-    opacity: 1;
-  }
-  40%,
+/* медленный дышащий zoom для фонового видео Hero (переносит центрирование
+   translate(-50%,-50%) внутрь кейфреймов, чтобы не конфликтовать со scale) */
+@keyframes hero-zoom {
+  0%,
   100% {
-    transform: translate(-620px, 440px) rotate(215deg);
-    opacity: 0;
+    transform: translate(-50%, -50%) scale(1);
   }
+  50% {
+    transform: translate(-50%, -50%) scale(1.08);
+  }
+}
+.hero-zoom {
+  animation: hero-zoom 20s ease-in-out infinite;
 }
 
 .animate-float-slow {
   animation: float-slow 8s ease-in-out infinite;
-}
-.animate-twinkle {
-  animation: twinkle 4s ease-in-out infinite;
 }
 
 /* марки-лента */
@@ -244,7 +241,7 @@ body {
   width: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: var(--void);
+  background: #ffffff;
 }
 ::-webkit-scrollbar-thumb {
   background: rgba(56, 189, 248, 0.25);

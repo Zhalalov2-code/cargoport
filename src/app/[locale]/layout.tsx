@@ -11,7 +11,7 @@ import CookieConsent from "@/components/CookieConsent";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
-  subsets: ["latin", "cyrillic"],
+  subsets: ["latin", "latin-ext", "cyrillic"],
 });
 
 const geistMono = Geist_Mono({
@@ -42,14 +42,14 @@ export async function generateMetadata({
     alternates: {
       canonical: `/${locale}`,
       languages: {
-        de: "/de",
+        lt: "/lt",
         en: "/en",
-        "x-default": "/de",
+        "x-default": "/lt",
       },
     },
     openGraph: {
       type: "website",
-      locale: locale === "de" ? "de_DE" : "en_US",
+      locale: locale === "lt" ? "lt_LT" : "en_US",
       url: `${SITE_URL}/${locale}`,
       siteName: "CargoPort",
       title: dict.meta.title,
@@ -84,16 +84,16 @@ export default async function LocaleLayout({
     name: "CargoPort",
     description: dict.meta.description,
     url: `${SITE_URL}/${locale}`,
-    areaServed: "Europe",
+    areaServed: "Worldwide",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Musterstraße 1",
-      postalCode: "20095",
-      addressLocality: "Hamburg",
-      addressCountry: "DE",
+      streetAddress: "Pavyzdžio g. 1",
+      postalCode: "LT-01100",
+      addressLocality: "Vilnius",
+      addressCountry: "LT",
     },
-    telephone: "+49 40 000 00 00",
-    email: "info@cargoport.de",
+    telephone: "+370 5 210 0000",
+    email: "info@cargoport.lt",
     sameAs: [],
   };
 
@@ -103,7 +103,7 @@ export default async function LocaleLayout({
       data-scroll-behavior="smooth"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased snap-y snap-proximity`}
     >
-      <body className="min-h-full flex flex-col bg-void text-paper">
+      <body className="min-h-full flex flex-col bg-white text-navy">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

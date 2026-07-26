@@ -15,7 +15,7 @@ const HUBS: Record<string, [number, number]> = {
   tokyo: [35.68, 139.69],
   saoPaulo: [-23.55, -46.63],
   sydney: [-33.86, 151.2],
-  berlin: [52.52, 13.4],
+  vilnius: [54.69, 25.28],
   mumbai: [19.07, 72.87],
   cairo: [30.04, 31.23],
   losAngeles: [34.05, -118.24],
@@ -40,7 +40,7 @@ const ROUTES: [keyof typeof HUBS, keyof typeof HUBS][] = [
   ["rotterdam", "newYork"], // Трансатлантический
   ["newYork", "saoPaulo"], // Северная — Южная Америка
   ["moscow", "shanghai"], // Новый Шёлковый путь
-  ["moscow", "berlin"], // Восточная — Западная Европа
+  ["moscow", "vilnius"], // Восточная — Западная Европа
   ["mumbai", "singapore"], // Индийский океан
   ["tokyo", "losAngeles"], // Тихий океан
   ["singapore", "sydney"], // Юго-Восточная Азия — Океания
