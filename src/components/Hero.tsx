@@ -41,7 +41,7 @@ export default function Hero({ locale }: { locale: Locale }) {
   return (
     <section
       id="top"
-      className="relative flex h-screen snap-start items-center justify-center overflow-hidden pt-28 pb-16"
+      className="relative flex h-screen items-center justify-center overflow-hidden pt-28 pb-16"
     >
       <HeroVideoBg />
 

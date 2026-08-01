@@ -14,7 +14,7 @@ const ICONS = [
 
 export default function Philosophy({ dict }: { dict: Dictionary["philosophy"] }) {
   return (
-    <section id="philosophy" className="relative mx-auto max-w-6xl snap-start px-6 py-28">
+    <section id="philosophy" className="relative mx-auto max-w-6xl px-6 py-28">
       <Reveal>
         <p className="text-center text-sm font-medium uppercase tracking-[0.25em] text-azure">
           {dict.eyebrow}

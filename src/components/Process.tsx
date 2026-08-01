@@ -5,7 +5,7 @@ import type { Dictionary } from "@/i18n/types";
 
 export default function Process({ dict }: { dict: Dictionary["process"] }) {
   return (
-    <section id="process" className="relative mx-auto max-w-6xl snap-start px-6 py-28">
+    <section id="process" className="relative mx-auto max-w-6xl px-6 py-28">
       <Reveal>
         <p className="text-center text-sm font-medium uppercase tracking-[0.25em] text-azure">
           {dict.eyebrow}

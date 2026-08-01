@@ -5,6 +5,16 @@ const dict: Dictionary = {
     title: "CargoPort — krovinių gabenimas iš bet kurio Europos miesto į visą pasaulį",
     description:
       "CargoPort — krovinių logistikos įmonė, įsikūrusi Vilniuje. Pasiimame jūsų krovinį iš bet kurio adreso Europoje ir pristatome jūra arba oru į bet kurį pasaulio miestą. Muitinės formalumai ir pristatymas „nuo durų iki durų“ įskaičiuoti.",
+    keywords: [
+      "krovinių gabenimas Vilnius",
+      "krovinių ekspedijavimas Lietuva",
+      "jūrų krovinių gabenimas Europa",
+      "oro krovinių gabenimas",
+      "pristatymas nuo durų iki durų",
+      "muitinės tarpininkas Lietuva",
+      "tarptautinis krovinių ekspeditorius",
+      "MB Cargoport",
+    ],
   },
   nav: {
     links: [
@@ -165,16 +175,20 @@ const dict: Dictionary = {
     paragraph:
       "Atsakome per vieną darbo dieną ir paskaičiuojame jūsų krovinio maršrutą — telefonu, el. paštu ar per pasiuntinį.",
     details: [
-      { label: "Adresas", value: "Pavyzdžio g. 1, LT-01100 Vilnius" },
-      { label: "Telefonas", value: "+370 5 210 0000" },
-      { label: "El. paštas", value: "info@cargoport.lt" },
-      { label: "Darbo laikas", value: "I–V 9:00–18:00 · Dispečerinė 24/7" },
+      { label: "Adresas", value: "Kauno g. 32B-48, LT-03202 Vilnius" },
+      { label: "Telefonas", value: "+49 (0) 170 11 02 651" },
+      { label: "El. paštas", value: "info@cargo-port.net" },
+      { label: "Darbo laikas", value: "I–V 9:00–18:00" },
     ],
     form: {
       name: "Jūsų vardas",
+      company: "Įmonės pavadinimas (nebūtina)",
       email: "Jūsų el. paštas",
       message: "Iš kur į kur? Aprašykite savo krovinį.",
       submit: "Siųsti žinutę",
+      sending: "Siunčiama…",
+      success: "Ačiū! Jūsų žinutė išsiųsta — atsakysime per vieną darbo dieną.",
+      error: "Įvyko klaida. Pabandykite dar kartą arba parašykite mums tiesiogiai el. paštu.",
       disclaimer:
         "Pateikdami šią formą sutinkate, kad jūsų duomenys būtų tvarkomi tam, kad galėtume susisiekti dėl jūsų siuntos.",
     },
@@ -216,33 +230,22 @@ const dict: Dictionary = {
         {
           heading: "Įmonės rekvizitai",
           body: [
-            "[UŽPILDYTI: pilnas įmonės pavadinimas, pvz. UAB CargoPort]",
-            "[UŽPILDYTI: gatvė ir namo numeris]",
-            "Vilnius, LT-01100, Lietuva",
+            "MB Cargoport",
+            "Kauno g. 32B-48",
+            "LT-03202 Vilnius, Lietuva",
           ],
         },
         {
           heading: "Atstovaujama",
-          body: ["[UŽPILDYTI: vadovo vardas ir pavardė]"],
+          body: ["Pavel Kinsfator"],
         },
         {
           heading: "Kontaktai",
-          body: ["Telefonas: +370 5 210 0000", "El. paštas: info@cargoport.lt"],
-        },
-        {
-          heading: "Registro duomenys",
-          body: [
-            "Įregistruota Juridinių asmenų registre (VĮ Registrų centras).",
-            "Juridinio asmens kodas: [UŽPILDYTI]",
-          ],
-        },
-        {
-          heading: "PVM mokėtojo kodas",
-          body: ["PVM mokėtojo kodas: [UŽPILDYTI, pvz. LT000000000]"],
+          body: ["Mobilus: +49 (0) 170 11 02 651", "El. paštas: info@cargo-port.net"],
         },
         {
           heading: "Atsakingas už turinį",
-          body: ["[UŽPILDYTI: vardas ir adresas, kaip nurodyta aukščiau]"],
+          body: ["Pavel Kinsfator, Kauno g. 32B-48, LT-03202 Vilnius, Lietuva"],
         },
         {
           heading: "ES ginčų sprendimas",
@@ -272,8 +275,8 @@ const dict: Dictionary = {
           heading: "1. Duomenų valdytojas",
           body: [
             "Už asmens duomenų tvarkymą šioje svetainėje atsakinga:",
-            "[UŽPILDYTI: įmonės pavadinimas], Vilnius, Lietuva",
-            "El. paštas: info@cargoport.lt · Telefonas: +370 5 210 0000",
+            "MB Cargoport, Kauno g. 32B-48, LT-03202 Vilnius, Lietuva",
+            "El. paštas: info@cargo-port.net · Mobilus: +49 (0) 170 11 02 651",
           ],
         },
         {

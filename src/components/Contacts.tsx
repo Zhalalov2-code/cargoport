@@ -1,7 +1,10 @@
 "use client";
 
+import { useState } from "react";
 import Reveal from "./Reveal";
 import type { Dictionary } from "@/i18n/types";
+
+type Status = "idle" | "sending" | "success" | "error";
 
 const Icon = ({ path }: { path: string }) => (
   <svg
@@ -27,8 +30,39 @@ const detailIcons = [
 ];
 
 export default function Contacts({ dict }: { dict: Dictionary["contacts"] }) {
+  const [status, setStatus] = useState<Status>("idle");
+  const [name, setName] = useState("");
+  const [company, setCompany] = useState("");
+  const [email, setEmail] = useState("");
+  const [message, setMessage] = useState("");
+
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    if (status === "sending") return;
+    setStatus("sending");
+
+    const form = e.currentTarget;
+    const website = (form.elements.namedItem("website") as HTMLInputElement | null)?.value ?? "";
+
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, company, email, message, website }),
+      });
+      if (!res.ok) throw new Error("request_failed");
+      setStatus("success");
+      setName("");
+      setCompany("");
+      setEmail("");
+      setMessage("");
+    } catch {
+      setStatus("error");
+    }
+  };
+
   return (
-    <section id="contact" className="relative mx-auto max-w-6xl snap-start px-6 py-28">
+    <section id="contact" className="relative mx-auto max-w-6xl px-6 py-28">
       <Reveal>
         <p className="text-center text-sm font-medium uppercase tracking-[0.25em] text-azure">
           {dict.eyebrow}
@@ -68,34 +102,66 @@ export default function Contacts({ dict }: { dict: Dictionary["contacts"] }) {
         <Reveal delay={0.12}>
           <form
             className="glass glass-sheen flex h-full flex-col gap-4 rounded-3xl p-7 sm:p-8"
-            onSubmit={(e) => e.preventDefault()}
+            onSubmit={handleSubmit}
           >
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
               <input
                 type="text"
+                name="name"
                 required
+                value={name}
+                onChange={(e) => setName(e.target.value)}
                 placeholder={dict.form.name}
                 className="glass rounded-xl px-5 py-3.5 text-sm text-navy placeholder:text-navy/40 focus:outline-none focus:ring-2 focus:ring-sky/40"
               />
               <input
                 type="email"
+                name="email"
                 required
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
                 placeholder={dict.form.email}
                 className="glass rounded-xl px-5 py-3.5 text-sm text-navy placeholder:text-navy/40 focus:outline-none focus:ring-2 focus:ring-sky/40"
               />
             </div>
+            <input
+              type="text"
+              name="company"
+              value={company}
+              onChange={(e) => setCompany(e.target.value)}
+              placeholder={dict.form.company}
+              className="glass rounded-xl px-5 py-3.5 text-sm text-navy placeholder:text-navy/40 focus:outline-none focus:ring-2 focus:ring-sky/40"
+            />
             <textarea
+              name="message"
               required
               rows={5}
+              value={message}
+              onChange={(e) => setMessage(e.target.value)}
               placeholder={dict.form.message}
               className="glass flex-1 resize-none rounded-xl px-5 py-3.5 text-sm text-navy placeholder:text-navy/40 focus:outline-none focus:ring-2 focus:ring-sky/40"
             />
+            <input
+              type="text"
+              name="website"
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              className="absolute left-[-9999px] h-0 w-0 opacity-0"
+            />
             <button
               type="submit"
-              className="glass-strong glass-sheen self-start rounded-xl px-7 py-3.5 text-sm font-semibold text-navy transition-transform hover:-translate-y-0.5"
+              disabled={status === "sending"}
+              className="glass-strong glass-sheen self-start rounded-xl px-7 py-3.5 text-sm font-semibold text-navy transition-transform hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-60"
             >
-              {dict.form.submit}
+              {status === "sending" ? dict.form.sending : dict.form.submit}
             </button>
+            {status === "success" && (
+              <p className="text-sm font-medium text-emerald-600">{dict.form.success}</p>
+            )}
+            {status === "error" && (
+              <p className="text-sm font-medium text-red-600">{dict.form.error}</p>
+            )}
             <p className="text-xs text-navy/40">{dict.form.disclaimer}</p>
           </form>
         </Reveal>

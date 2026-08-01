@@ -16,6 +16,7 @@ export type Dictionary = {
   meta: {
     title: string;
     description: string;
+    keywords: string[];
   };
   nav: {
     links: NavLink[];
@@ -71,9 +72,13 @@ export type Dictionary = {
     details: ContactDetail[];
     form: {
       name: string;
+      company: string;
       email: string;
       message: string;
       submit: string;
+      sending: string;
+      success: string;
+      error: string;
       disclaimer: string;
     };
   };

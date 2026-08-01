@@ -5,6 +5,16 @@ const dict: Dictionary = {
     title: "CargoPort — Cargo from Any City in Europe to Anywhere in the World",
     description:
       "CargoPort is a cargo logistics company based in Vilnius. We pick up your freight from any address in Europe and deliver it by sea or air to any city in the world. Customs handling and door-to-door delivery included.",
+    keywords: [
+      "cargo logistics Vilnius",
+      "freight forwarding Lithuania",
+      "sea freight Europe",
+      "air cargo shipping",
+      "door-to-door cargo delivery",
+      "customs clearance Lithuania",
+      "international freight forwarder",
+      "MB Cargoport",
+    ],
   },
   nav: {
     links: [
@@ -165,16 +175,20 @@ const dict: Dictionary = {
     paragraph:
       "We'll reply within one business day and calculate the route for your cargo — by phone, email, or messenger.",
     details: [
-      { label: "Address", value: "Pavyzdžio g. 1, LT-01100 Vilnius" },
-      { label: "Phone", value: "+370 5 210 0000" },
-      { label: "Email", value: "info@cargoport.lt" },
-      { label: "Business Hours", value: "Mon–Fri 9:00 AM–6:00 PM (EET) · Dispatch 24/7" },
+      { label: "Address", value: "Kauno g. 32B-48, LT-03202 Vilnius" },
+      { label: "Phone", value: "+49 (0) 170 11 02 651" },
+      { label: "Email", value: "info@cargo-port.net" },
+      { label: "Business Hours", value: "Mon–Fri 9:00 AM–6:00 PM (EET)" },
     ],
     form: {
       name: "Your name",
+      company: "Company name (optional)",
       email: "Your email",
       message: "From where to where? Describe your cargo.",
       submit: "Send message",
+      sending: "Sending…",
+      success: "Thanks! Your message has been sent — we'll get back to you within one business day.",
+      error: "Something went wrong. Please try again or email us directly.",
       disclaimer:
         "By submitting this form, you consent to the processing of your data so we can contact you regarding your shipment.",
     },
@@ -216,33 +230,22 @@ const dict: Dictionary = {
         {
           heading: "Company details",
           body: [
-            "[PLEASE FILL IN: Full legal company name, e.g. UAB CargoPort]",
-            "[PLEASE FILL IN: Street and house number]",
-            "Vilnius, LT-01100, Lithuania",
+            "MB Cargoport",
+            "Kauno g. 32B-48",
+            "LT-03202 Vilnius, Lithuania",
           ],
         },
         {
           heading: "Represented by",
-          body: ["[PLEASE FILL IN: Name of managing director]"],
+          body: ["Pavel Kinsfator"],
         },
         {
           heading: "Contact",
-          body: ["Phone: +370 5 210 0000", "Email: info@cargoport.lt"],
-        },
-        {
-          heading: "Register entry",
-          body: [
-            "Registered with the Register of Legal Entities of the Republic of Lithuania (State Enterprise Centre of Registers).",
-            "Legal entity code: [PLEASE FILL IN]",
-          ],
-        },
-        {
-          heading: "VAT number",
-          body: ["VAT payer code: [PLEASE FILL IN, e.g. LT000000000]"],
+          body: ["Mobile: +49 (0) 170 11 02 651", "Email: info@cargo-port.net"],
         },
         {
           heading: "Responsible for content",
-          body: ["[PLEASE FILL IN: Name and address as above]"],
+          body: ["Pavel Kinsfator, Kauno g. 32B-48, LT-03202 Vilnius, Lithuania"],
         },
         {
           heading: "EU dispute resolution",
@@ -272,8 +275,8 @@ const dict: Dictionary = {
           heading: "1. Data controller",
           body: [
             "The party responsible for data processing on this website is:",
-            "[PLEASE FILL IN: Company name], Vilnius, Lithuania",
-            "Email: info@cargoport.lt · Phone: +370 5 210 0000",
+            "MB Cargoport, Kauno g. 32B-48, LT-03202 Vilnius, Lithuania",
+            "Email: info@cargo-port.net · Mobile: +49 (0) 170 11 02 651",
           ],
         },
         {

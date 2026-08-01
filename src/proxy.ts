@@ -21,6 +21,6 @@ export function proxy(request: NextRequest) {
 export const config = {
   matcher: [
     // пропускаем статику, картинки, API и системные файлы next
-    "/((?!_next|api|favicon.ico|hero-planet.mp4|hero-planet.original.mp4|services|.*\\.\\w+$).*)",
+    "/((?!_next|api|favicon.ico|hero-planet.mp4|hero-planet.original.mp4|services|opengraph-image|twitter-image|.*\\.\\w+$).*)",
   ],
 };

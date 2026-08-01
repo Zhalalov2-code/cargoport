@@ -48,7 +48,7 @@ export default function PhotoSlides({ dict }: { dict: Dictionary["slides"] }) {
   const activeMedia = media[index];
 
   return (
-    <section id="slides" className="relative mx-auto max-w-6xl snap-start px-6 py-28">
+    <section id="slides" className="relative mx-auto max-w-6xl px-6 py-28">
       <Reveal>
         <p className="text-center text-sm font-medium uppercase tracking-[0.25em] text-azure">
           {dict.eyebrow}
@@ -65,7 +65,7 @@ export default function PhotoSlides({ dict }: { dict: Dictionary["slides"] }) {
           onMouseEnter={() => timer.current && clearInterval(timer.current)}
           onMouseLeave={reset}
         >
-          <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[1.6rem] sm:aspect-[16/8]">
+          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[1.6rem] sm:aspect-[16/8]">
             <AnimatePresence mode="popLayout">
               <motion.div
                 key={index}
@@ -99,7 +99,7 @@ export default function PhotoSlides({ dict }: { dict: Dictionary["slides"] }) {
             </AnimatePresence>
 
             {/* подпись liquid glass */}
-            <div className="absolute inset-x-0 bottom-0 flex flex-col gap-3 p-5 sm:flex-row sm:items-end sm:justify-between sm:p-8">
+            <div className="absolute inset-x-0 bottom-0 flex flex-col gap-2 p-4 sm:flex-row sm:items-end sm:justify-between sm:gap-3 sm:p-8">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={index}
@@ -107,15 +107,17 @@ export default function PhotoSlides({ dict }: { dict: Dictionary["slides"] }) {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -10 }}
                   transition={{ duration: 0.5 }}
-                  className="glass-strong max-w-lg rounded-2xl p-5"
+                  className="glass-strong max-w-lg rounded-2xl p-4 sm:p-5"
                 >
                   <span className="inline-block rounded-full bg-azure/10 px-3 py-1 text-xs font-medium text-azure">
                     {active.tag}
                   </span>
-                  <h3 className="mt-3 text-xl font-semibold text-navy sm:text-2xl">
+                  <h3 className="mt-2 text-lg font-semibold text-navy sm:mt-3 sm:text-2xl">
                     {active.title}
                   </h3>
-                  <p className="mt-2 text-sm text-navy/75">{active.desc}</p>
+                  <p className="mt-1.5 line-clamp-3 text-sm text-navy/75 sm:mt-2 sm:line-clamp-none">
+                    {active.desc}
+                  </p>
                 </motion.div>
               </AnimatePresence>
 
@@ -123,16 +125,16 @@ export default function PhotoSlides({ dict }: { dict: Dictionary["slides"] }) {
                 <button
                   aria-label={dict.prevLabel}
                   onClick={() => go(-1)}
-                  className="glass flex h-11 w-11 items-center justify-center rounded-full text-navy transition-transform hover:-translate-y-0.5"
+                  className="glass flex h-9 w-9 items-center justify-center rounded-full text-navy transition-transform hover:-translate-y-0.5 sm:h-11 sm:w-11"
                 >
-                  <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 18l-6-6 6-6" /></svg>
+                  <svg viewBox="0 0 24 24" className="h-4 w-4 sm:h-5 sm:w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 18l-6-6 6-6" /></svg>
                 </button>
                 <button
                   aria-label={dict.nextLabel}
                   onClick={() => go(1)}
-                  className="glass flex h-11 w-11 items-center justify-center rounded-full text-navy transition-transform hover:-translate-y-0.5"
+                  className="glass flex h-9 w-9 items-center justify-center rounded-full text-navy transition-transform hover:-translate-y-0.5 sm:h-11 sm:w-11"
                 >
-                  <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 18l6-6-6-6" /></svg>
+                  <svg viewBox="0 0 24 24" className="h-4 w-4 sm:h-5 sm:w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 18l6-6-6-6" /></svg>
                 </button>
               </div>
             </div>

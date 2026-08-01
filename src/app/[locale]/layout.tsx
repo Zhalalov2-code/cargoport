@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
 import "../globals.css";
@@ -23,6 +23,11 @@ export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
 
+export const viewport: Viewport = {
+  themeColor: "#030713",
+  colorScheme: "light",
+};
+
 export async function generateMetadata({
   params,
 }: {
@@ -34,11 +39,20 @@ export async function generateMetadata({
 
   return {
     metadataBase: new URL(SITE_URL),
+    applicationName: "MB Cargoport",
     title: {
       default: dict.meta.title,
       template: `%s — CargoPort`,
     },
     description: dict.meta.description,
+    keywords: dict.meta.keywords,
+    authors: [{ name: "MB Cargoport", url: SITE_URL }],
+    creator: "MB Cargoport",
+    publisher: "MB Cargoport",
+    category: "logistics",
+    formatDetection: {
+      telephone: false,
+    },
     alternates: {
       canonical: `/${locale}`,
       languages: {
@@ -50,8 +64,9 @@ export async function generateMetadata({
     openGraph: {
       type: "website",
       locale: locale === "lt" ? "lt_LT" : "en_US",
+      alternateLocale: locale === "lt" ? "en_US" : "lt_LT",
       url: `${SITE_URL}/${locale}`,
-      siteName: "CargoPort",
+      siteName: "MB Cargoport",
       title: dict.meta.title,
       description: dict.meta.description,
     },
@@ -63,6 +78,13 @@ export async function generateMetadata({
     robots: {
       index: true,
       follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
     },
   };
 }
@@ -81,19 +103,31 @@ export default async function LocaleLayout({
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "CargoPort",
+    "@id": `${SITE_URL}/#organization`,
+    name: "MB Cargoport",
+    legalName: "MB Cargoport",
     description: dict.meta.description,
     url: `${SITE_URL}/${locale}`,
+    logo: `${SITE_URL}/services/icon-cargoport-transparent.png`,
+    image: `${SITE_URL}/services/icon-cargoport-transparent.png`,
     areaServed: "Worldwide",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Pavyzdžio g. 1",
-      postalCode: "LT-01100",
+      streetAddress: "Kauno g. 32B-48",
+      postalCode: "LT-03202",
       addressLocality: "Vilnius",
       addressCountry: "LT",
     },
-    telephone: "+370 5 210 0000",
-    email: "info@cargoport.lt",
+    telephone: "+491701102651",
+    email: "info@cargo-port.net",
+    contactPoint: {
+      "@type": "ContactPoint",
+      telephone: "+491701102651",
+      contactType: "customer service",
+      email: "info@cargo-port.net",
+      areaServed: "Worldwide",
+      availableLanguage: ["English", "Lithuanian", "German"],
+    },
     sameAs: [],
   };
 
@@ -101,7 +135,7 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       data-scroll-behavior="smooth"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased snap-y snap-proximity`}
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-white text-navy">
         <script
