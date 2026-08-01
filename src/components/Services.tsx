@@ -44,7 +44,7 @@ const media = [
   },
   {
     icon: "M1 12h13V5H1zM14 8h4l3 4v4h-7zM5.5 19a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M17.5 19a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3",
-    img: "/services/lkw.png",
+    img: "/services/lkw-new.jpg",
   },
 ];
 

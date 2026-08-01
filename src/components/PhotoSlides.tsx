@@ -16,7 +16,7 @@ const media = [
     tint: "from-azure/60",
   },
   {
-    img: "/services/lkw-cargo.jpg",
+    img: "/services/lkw-new2.jpeg",
     tint: "from-navy/70",
   },
 ];

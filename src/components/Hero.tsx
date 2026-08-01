@@ -22,6 +22,8 @@ const GREETINGS = [
 const BUTTONS: Record<Locale, { primary: string; secondary: string }> = {
   lt: { primary: "Susisiekite su mumis", secondary: "Peržiūrėti paslaugas" },
   en: { primary: "Get in touch", secondary: "View services" },
+  ru: { primary: "Связаться с нами", secondary: "Посмотреть услуги" },
+  de: { primary: "Kontakt aufnehmen", secondary: "Leistungen ansehen" },
 };
 
 export default function Hero({ locale }: { locale: Locale }) {

@@ -3,6 +3,13 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
 import "../globals.css";
 import { locales, type Locale } from "@/i18n/config";
+
+const OG_LOCALES: Record<Locale, string> = {
+  lt: "lt_LT",
+  en: "en_US",
+  ru: "ru_RU",
+  de: "de_DE",
+};
 import { getDictionary } from "@/i18n/get-dictionary";
 import { SITE_URL } from "@/lib/site";
 import Navbar from "@/components/Navbar";
@@ -56,15 +63,16 @@ export async function generateMetadata({
     alternates: {
       canonical: `/${locale}`,
       languages: {
-        lt: "/lt",
-        en: "/en",
+        ...Object.fromEntries(locales.map((l) => [l, `/${l}`])),
         "x-default": "/lt",
       },
     },
     openGraph: {
       type: "website",
-      locale: locale === "lt" ? "lt_LT" : "en_US",
-      alternateLocale: locale === "lt" ? "en_US" : "lt_LT",
+      locale: OG_LOCALES[locale as Locale],
+      alternateLocale: locales
+        .filter((l) => l !== locale)
+        .map((l) => OG_LOCALES[l]),
       url: `${SITE_URL}/${locale}`,
       siteName: "MB Cargoport",
       title: dict.meta.title,
@@ -126,7 +134,7 @@ export default async function LocaleLayout({
       contactType: "customer service",
       email: "info@cargo-port.net",
       areaServed: "Worldwide",
-      availableLanguage: ["English", "Lithuanian", "German"],
+      availableLanguage: ["English", "Lithuanian", "German", "Russian"],
     },
     sameAs: [],
   };
