@@ -18,7 +18,10 @@ export async function generateMetadata({
     title: dict.legalPages.datenschutz.title,
     alternates: {
       canonical: `/${locale}/datenschutz`,
-      languages: { lt: "/lt/datenschutz", en: "/en/datenschutz", "x-default": "/lt/datenschutz" },
+      languages: {
+        ...Object.fromEntries(locales.map((l) => [l, `/${l}/datenschutz`])),
+        "x-default": "/lt/datenschutz",
+      },
     },
     robots: { index: true, follow: true },
   };

@@ -26,6 +26,13 @@ const BUTTONS: Record<Locale, { primary: string; secondary: string }> = {
   de: { primary: "Kontakt aufnehmen", secondary: "Leistungen ansehen" },
 };
 
+const AI_DISCLAIMERS: Record<Locale, string> = {
+  lt: "Simbolinis vaizdavimas · Sugeneruota DI",
+  en: "Symbolic representation · AI-generated",
+  ru: "Символическая иллюстрация · Создано ИИ",
+  de: "Symbolische Darstellung · KI-generiert",
+};
+
 export default function Hero({ locale }: { locale: Locale }) {
   const [index, setIndex] = useState(0);
 
@@ -106,6 +113,10 @@ export default function Hero({ locale }: { locale: Locale }) {
           <path d="M12 4v15m0 0l-6-6m6 6l6-6" />
         </svg>
       </div>
+
+      <span className="pointer-events-none absolute bottom-2 right-2.5 z-10 inline-flex items-center rounded bg-black/55 px-1.5 py-0.5 text-[8px] font-medium tracking-tight text-white/85 backdrop-blur-md shadow-sm sm:bottom-4 sm:right-6 sm:rounded-md sm:px-2.5 sm:py-1 sm:text-xs sm:tracking-wide">
+        {AI_DISCLAIMERS[locale]}
+      </span>
     </section>
   );
 }

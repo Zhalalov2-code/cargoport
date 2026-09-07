@@ -94,6 +94,12 @@ export async function generateMetadata({
         "max-video-preview": -1,
       },
     },
+    other: {
+      "geo.region": "LT-VL",
+      "geo.placename": "Vilnius",
+      "geo.position": "54.6738;25.2678",
+      "ICBM": "54.6738, 25.2678",
+    },
   };
 }
 
@@ -110,7 +116,7 @@ export default async function LocaleLayout({
 
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "Organization",
+    "@type": ["Organization", "LogisticsService"],
     "@id": `${SITE_URL}/#organization`,
     name: "MB Cargoport",
     legalName: "MB Cargoport",
@@ -126,6 +132,12 @@ export default async function LocaleLayout({
       addressLocality: "Vilnius",
       addressCountry: "LT",
     },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: 54.6738,
+      longitude: 25.2678,
+    },
+    hasMap: "https://maps.google.com/maps?q=Kauno+g.+32B-48,+03202+Vilnius",
     telephone: "+491701102651",
     email: "info@cargo-port.net",
     contactPoint: {
@@ -136,7 +148,6 @@ export default async function LocaleLayout({
       areaServed: "Worldwide",
       availableLanguage: ["English", "Lithuanian", "German", "Russian"],
     },
-    sameAs: [],
   };
 
   return (

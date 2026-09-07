@@ -266,6 +266,12 @@ const dict: Dictionary = {
             "Mūsų svetainėje gali būti nuorodų į išorines trečiųjų šalių svetaines, kurių turiniui neturime jokios įtakos. Už susietų puslapių turinį visada atsako atitinkamas paslaugos teikėjas ar valdytojas.",
           ],
         },
+        {
+          heading: "Pastaba dėl vaizdinės medžiagos ir DI",
+          body: [
+            "Svetainės viršuje esantis foninis vaizdo įrašas ir atskiros grafinės iliustracijos yra simbolinio pobūdžio ir iš dalies sukurti naudojant dirbtinį intelektą (DI) arba licencijuotą medžiagą. Jie neatspindi tiesioginio mūsų patalpų, konkrečių transporto priemonių ar procesų atvaizdo.",
+          ],
+        },
       ],
     },
     datenschutz: {

@@ -266,6 +266,12 @@ const dict: Dictionary = {
             "Our site may contain links to external third-party websites over whose content we have no control. The respective provider or operator of the linked pages is always responsible for their content.",
           ],
         },
+        {
+          heading: "Notice on visual media and AI",
+          body: [
+            "The background video in the hero area and individual graphical assets on this website serve as symbolic illustrations and were partly created using artificial intelligence (AI) or licensed media. They do not constitute a literal depiction of our premises, specific fleet assets, or actual operations.",
+          ],
+        },
       ],
     },
     datenschutz: {

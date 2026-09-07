@@ -156,6 +156,7 @@ export default function HeroVideoBg() {
           ref={videoRef}
           className="hero-zoom absolute left-1/2 top-1/2 h-full w-full object-cover blur-[3px]"
           style={{ opacity: 0, transition: `opacity ${FADE_IN}s linear` }}
+          poster="/services/airport.jpg"
           muted
           playsInline
           preload="auto"

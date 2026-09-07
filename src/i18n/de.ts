@@ -266,6 +266,12 @@ const dict: Dictionary = {
             "Unsere Seite kann Links zu externen Websites Dritter enthalten, auf deren Inhalte wir keinen Einfluss haben. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber verantwortlich.",
           ],
         },
+        {
+          heading: "Hinweise zu Bild- und Videomaterial",
+          body: [
+            "Das im Kopfbereich eingebundene Hintergrundvideo sowie einzelne grafische Darstellungen auf dieser Website dienen als symbolische Illustrationen und wurden teilweise mithilfe künstlicher Intelligenz (KI) oder lizenzierter Medien erstellt. Sie stellen keine tatsächliche Abbildung unserer Betriebsstätte, spezifischer Fahrzeuge oder realer Transportvorgänge dar.",
+          ],
+        },
       ],
     },
     datenschutz: {
